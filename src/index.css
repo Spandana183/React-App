@@ -1,0 +1,105 @@
+body {
+  background: #161616ff;
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 10px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(40, 44, 63, 0.10);
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+  margin: 48px auto;
+  padding: 28px 22px;
+  border: 1px solid #ececec;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 10px 10px 40px rgba(248, 41, 4, 0.973);
+}
+
+.head {
+  text-align: left;
+  margin-bottom: 18px;
+}
+
+.head h2 {
+  font-size: 1.7rem;
+  color: #fc8019; /* Swiggy Orange */
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.head time {
+  display: block;
+  font-size: 1rem;
+  color: #a3a3a3;
+  margin-top: 6px;
+}
+
+.details {
+  background: #f9fafc;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  color: #333;
+  font-size: 1.05rem;
+  box-shadow: 0 1px 6px rgba(40, 44, 63, 0.06);
+  border-left: 4px solid #fc8019; /* Swiggy Orange */
+  display: flex;
+  justify-content: space-between;
+}
+
+.details p {
+  margin: 8px 0;
+  font-weight: 500;
+}
+
+.foot {
+  text-align: center;
+  color: #fc8019; /* Zomato Red */
+  font-size: 1rem;
+  margin-top: 16px;
+   letter-spacing: 0.5px; 
+  font-weight: 600;
+}
+
+/* Responsive for mobile */
+@media (max-width: 500px) {
+  .card {
+    max-width: 98vw;
+    padding: 16px 6px;
+    gap: 20px;
+  }
+  .head h2 {
+    font-size: 1.2rem;
+  }
+}
+
+.mainParent{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.main{
+  color: rgb(18, 19, 18);
+  text-align: center;
+  background-color: rgb(248, 134, 3);
+  height: 100px;
+  font-weight: 800;
+  font-size: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo{
+  height: 200px;
+  width: 200px;
+
+}
+
